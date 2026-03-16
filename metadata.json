@@ -1,0 +1,5 @@
+{
+  "name": "日本旅行行程 APP",
+  "description": "一個完整的旅遊行程規劃應用程式架構，包含行程表、工具、記帳與設定功能。",
+  "requestFramePermissions": []
+}
